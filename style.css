@@ -1,0 +1,111 @@
+body {
+    font-family: 'Great Vibes', 'Georgia', cursive, sans-serif;
+    background-image: url('background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+img {
+    border-radius: 25px;
+}
+
+.container {
+    background-color:#50ffea;
+    border: 3px solid #ff359c;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.container2 {
+    background-color: #50ffea;
+    border: 3px solid #ff359c;
+    border-radius: 10px;
+    max-width: 270px;
+    margin: 0 auto;
+    padding: 30px;
+    text-align: center;
+    align-items: center;
+}
+
+.lista {
+    background-color: #50ffea;
+    border: 3px solid #ff359c;
+    border-radius: 8px;
+    max-width: 200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #ff359c;
+}
+
+h2 {
+    color: #ff359c;
+}
+
+h3 {
+    color: #ff359c;
+}
+
+
+title {
+    color: #ff359c;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #69edf5;
+    border-radius: 5px;
+}
+
+button { 
+  background-color: #ff359c; 
+  padding: 10px; 
+  border: 2px solid #69edf5; 
+  border-radius: 4px; 
+  width: 100%; 
+  cursor: pointer; 
+}
+
+button:hover {
+    background-color: #ffa1db;
+    
+}
+
+.resultado {
+    background-color: #e7f3fe;
+    border-left: 6px solid #2196F3;
+    padding: 15px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.explicacao {
+    font-size: 0.9em;
+    color: #69edf5;
+    margin-top: 15px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}

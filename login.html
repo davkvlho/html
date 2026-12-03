@@ -3,34 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilo.css">
-    <title>Bake My Day - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Aloha Drinks - Login</title>
 </head>
 <body>
-
     <header>
-        <h1>Área de Acesso do Cliente</h1>
+        <img src="logo.png" width="300" alt="Logo Aloha Drinks">
     </header>
+    <nav>
 
     <nav>
         <div class="lista">
         <ul style="list-style-type: none; padding: 0; margin: 0;">
             <li><a href="index.html">Início</a></li>
-            <li><a href="produtos.html">Nossos Cupcakes</a></li>
+            <li><a href="drinks.html">Nossos Drinks</a></li>
             <li><a href="cadastro.html">Cadastro / Contato</a></li>
             <li><a href="login.html">Área do Cliente</a></li>
             <li><a href="quemsomos.html">Quem Somos</a></li>
         </ul>
         </div>
     </nav>
+    <br><br>
 
     <main>
         <section>
+        <div class="container">
+            <header>
+              <h1>Área de Acesso do Cliente</h1>
+            </header>
             <h2>Identifique-se para gerenciar seus pedidos</h2>
-            <p>Insira seus dados abaixo para acessar sua conta de entregas.</p>
+            <p>Insira seus dados abaixo para acessar sua conta de entregas e reservas.</p>
 
             <form action="index.html" method="post">
-                <div class="container">
                 <div>
                     <label for="txt-login-email">E-mail Cadastrado:</label>
                     <input type="email" id="txt-login-email" name="login_email" required placeholder="exemplo@email.com">
@@ -49,11 +53,12 @@
             </form>
 
             <p>Ainda não tem conta? <a href="cadastro.html">Crie seu cadastro aqui</a>.</p>
+        </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Bake My Day Cupcakes. Todos os direitos reservados.</p>
+        <p>&copy; 2026 Aloha Drinks. Todos os direitos reservados.</p>
     </footer>
 
 </body>
